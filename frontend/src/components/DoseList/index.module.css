@@ -1,0 +1,10 @@
+.title { display: flex; align-items: center; gap: 16px; }
+.title::after { content: ""; flex: 1; height: 1px; background: var(--foil-edge); }
+.list { list-style: none; margin: 8px 0 0; padding: 0; }
+.list li { display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; gap: 12px; align-items: center; padding: 10px 0; border-top: 1px solid var(--line); }
+.list li:first-child { border-top: 0; }
+.list time { font-weight: 650; }
+.name { overflow-wrap: anywhere; line-height: 1.35; }
+.name small { display: block; font-size: .875rem; color: var(--muted); }
+.late small { color: var(--late); font-weight: 600; }
+.taken small { color: var(--ok); }

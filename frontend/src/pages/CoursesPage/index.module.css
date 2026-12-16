@@ -1,0 +1,7 @@
+.columns { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 40px; align-items: start; }
+.stack { display: grid; gap: 28px; min-width: 0; }
+.stack > h2 { display: flex; align-items: center; gap: 16px; }
+.stack > h2::after { content: ""; flex: 1; height: 1px; background: var(--foil-edge); }
+.archive summary { cursor: pointer; font-weight: 600; padding: 8px 0; }
+.archive .stack { margin-top: 12px; }
+@media (max-width: 860px) { .columns { grid-template-columns: minmax(0, 1fr); gap: 28px; } }

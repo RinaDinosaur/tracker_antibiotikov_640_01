@@ -1,0 +1,14 @@
+.env
+.DS_Store
+.idea/
+.vscode/
+
+# Python
+venv/
+__pycache__/
+.pytest_cache/
+*.db
+
+# Node
+node_modules/
+dist/

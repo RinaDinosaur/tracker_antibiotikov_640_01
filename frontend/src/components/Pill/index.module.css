@@ -1,0 +1,8 @@
+.pill { width: 19px; height: 34px; border-radius: 14px; display: grid; place-items: center; }
+.pill svg { width: 13px; height: 13px; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.large { width: 28px; height: 52px; }
+.pending { background: linear-gradient(90deg, #ffffff4d, #fff0 45%), linear-gradient(#4f7bc4 50%, #fff 50%); box-shadow: 0 0 0 1px #7f9bcb, 0 0 0 4px #f5f9ff, 0 0 0 5px var(--foil-edge); }
+.late { box-shadow: 0 0 0 1px #7f9bcb, 0 0 0 3px #f5f9ff, 0 0 0 5.5px #c8752f; }
+.muted { background: #b4c0d3; }
+.taken { background: #c3d2ea; color: var(--blue-dark); box-shadow: inset 0 2px 3px #2c4d8940, 0 0 0 3px #f0f5fd; }
+.skipped { background: #f5f8fd; color: var(--danger); box-shadow: 0 0 0 1.5px #8497b8; }

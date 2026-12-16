@@ -1,0 +1,9 @@
+.blister { display: grid; gap: 10px; }
+.strip { display: grid; grid-template-columns: 44px repeat(7, minmax(0, 1fr)); align-items: center; padding: 8px 8px 8px 4px; background: var(--foil); border: 1px solid var(--foil-edge); border-radius: 14px; }
+.day { grid-row: 1; padding-bottom: 4px; text-align: center; font-size: .75rem; line-height: 1.25; color: var(--muted); }
+.day b { display: block; width: 26px; margin: 0 auto; font-size: .9375rem; font-weight: 600; color: var(--ink); }
+.today { composes: day; }
+.today b { background: var(--blue); color: #fff; border-radius: 6px; }
+.hour { font-size: .75rem; color: var(--muted); text-align: center; }
+.cell { width: 100%; height: 46px; padding: 0; border: 0; border-radius: 8px; background: none; cursor: pointer; display: grid; place-items: center; }
+.cell:hover { background: #ffffffa6; }

@@ -1,0 +1,8 @@
+.form { display: grid; gap: 18px; }
+.pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.names { composes: pair; }
+.times { display: grid; grid-template-columns: repeat(auto-fill, minmax(112px, 1fr)); gap: 8px; }
+.summary { padding: 12px 14px; border-radius: var(--r-ctl); background: var(--page); font-size: .9375rem; }
+.check { display: flex; gap: 10px; align-items: flex-start; font-size: .9375rem; cursor: pointer; }
+.check input { flex: none; width: 20px; height: 20px; margin: 2px 0 0; accent-color: var(--blue); }
+@media (max-width: 480px) { .names { grid-template-columns: minmax(0, 1fr); } }

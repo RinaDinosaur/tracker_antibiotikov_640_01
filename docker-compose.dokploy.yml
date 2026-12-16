@@ -1,0 +1,27 @@
+# Деплой в Dokploy. Для локального запуска используйте docker-compose.yml.
+# Порты хоста не публикуются: домен подключает Traefik (сервис frontend, порт 80).
+services:
+  # Уникальное имя: в общей сети Dokploy может быть чужой сервис api.
+  antibiotic-tracker-api:
+    build:
+      context: ./backend
+      target: runtime
+    volumes:
+      - data:/data
+    networks: [default]
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    environment:
+      API_HOST: antibiotic-tracker-api
+      BASIC_AUTH_USER: admin
+      BASIC_AUTH_PASSWORD: "0000"
+    networks: [default]
+    depends_on:
+      antibiotic-tracker-api:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  data:
